@@ -1,6 +1,7 @@
 ---
 name: powerversion
-description: Gera e executa commits locais atômicos e coesos no git a partir das mudanças pendentes do workspace, em modo autônomo, com Conventional Commits em pt-BR, agrupamento por unidade lógica (não por arquivo), auditoria de segurança (segredos, autoria e prompt injection) e rastreabilidade opcional de Issues (GitLab, GitHub, Forgejo) via "Issue atual: #id". Usar sempre que o usuário invocar /powerversion ou pedir para versionar, commitar, organizar commits, gerar commits atômicos ou registrar alterações no git, mesmo sem citar a skill pelo nome. Nunca faz push nem operações remotas.
+description: >-
+  Gera e executa commits locais atômicos e coesos no git a partir das mudanças pendentes do workspace, em modo autônomo, com Conventional Commits em pt-BR, agrupamento por unidade lógica (não por arquivo), auditoria de segurança (segredos, autoria e prompt injection) e rastreabilidade opcional de Issues (GitLab, GitHub, Forgejo) via "Issue atual: #id". Usar sempre que o usuário invocar /powerversion ou pedir para versionar, commitar, organizar commits, gerar commits atômicos ou registrar alterações no git, mesmo sem citar a skill pelo nome. Nunca faz push nem operações remotas.
 ---
 
 # powerversion — Engine de Versionamento Git Local (Commits Coesos)
